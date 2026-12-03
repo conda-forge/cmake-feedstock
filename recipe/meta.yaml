@@ -9,7 +9,7 @@ source:
   sha256: e3cde3ca83dc2d3212105326b8f1b565116be808394384007e7ef1c253af6caa
 
 build:
-  number: 0
+  number: 1
   ignore_run_exports:
     - vc
 
